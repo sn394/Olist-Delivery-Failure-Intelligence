@@ -60,6 +60,11 @@ The Power BI dashboard includes:
 ## Project Status
 Power BI dashboard and SQL analysis completed. Documentation and project files are being organized for portfolio presentation.
 
+
+## Power BI Dashboard
+
+[Download Olist Delivery Failure Intelligence (.pbix)](https://drive.google.com/file/d/1sUR45pVn-w77WgXj2Zo77D7WFweY51Zp/view?usp=sharing)
+
 ---
 **Author:** Sneha Jadhav  
 **Tools:** MySQL | Power BI | SQL | DAX
